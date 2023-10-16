@@ -1,22 +1,22 @@
-Configure Static NAT on Router 1
+**Configure Static NAT on Router 1**
 
-Define "Inside" and "Outside" on your NAT interfaces:
+**Define "Inside" and "Outside" on your NAT interfaces:**
 
 in R1(config)$
 
-interface fastEthernet 0/0
+- interface fastEthernet 0/0
 
-ip nat inside
+- ip nat inside
 
-exit
+- exit
 
-interface serial 0/0/0
+- interface serial 0/0/0
 
-ip nat outside
+- ip nat outside
 
-exit
+- exit
 
-Create The Static Rule
+**Create The Static Rule**
 
 R1(config)#ip nat inside source static 10.0.0.2 50.0.0.1
 
