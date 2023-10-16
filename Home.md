@@ -1,3 +1,5 @@
 Welcome to the NET330 wiki!
 
 [[ CLI ]]
+
+[[ Lab 6-1: NAT Configuration Static ]]
