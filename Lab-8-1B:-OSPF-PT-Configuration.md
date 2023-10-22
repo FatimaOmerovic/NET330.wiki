@@ -1,4 +1,4 @@
-Border Router: Network 1
+### **Border Router: Network 1**
 - `enable`
 - `config t`
 - `hostname Fatima-BorderRouter1`
@@ -9,7 +9,7 @@ Border Router: Network 1
 - `router ospf 1`
 - `network 10.19.1.0 0.0.0.7 area 0`
 
-East Router: Network 2
+### **East Router: Network 2**
 - `enable`
 - `config t`
 - `hostname Fatima-EastRouter2`
@@ -24,7 +24,7 @@ East Router: Network 2
 - `network 10.19.1.20 0.0.0.3 area 0`
 - `network 10.19.20.0 0.0.0.255 area 0`
 
-Data Center: Network 3
+### **Data Center: Network 3**
 - `enable`
 - `config t`
 - `hostname Paul-DataCenter-Router3`
@@ -45,7 +45,7 @@ Data Center: Network 3
 - `network 10.8.1.32 0.0.0.3 area 0`
 - `network 10.8.1.20 0.0.0.3 area 0`
 
-West Router: Network 4
+### **West Router: Network 4**
 - `enable`
 - `config t`
 - `hostname Paul-West-Router4`
