@@ -1,11 +1,11 @@
 Referencing previous PT file...
 
 ### **Border Router: Network 1**
-- `enable 
-- `config t 
-- `interface GigabitEthernet 0/0 
-- `ip ospf message-digest-key 1 md5 testing 
-- `ip ospf authentication message-digest
+- `enable`
+- `config t `
+- `interface GigabitEthernet 0/0`
+- `ip ospf message-digest-key 1 md5 testing `
+- `ip ospf authentication message-digest`
 
 ### **East Router: Network 2**
 - `enable 
