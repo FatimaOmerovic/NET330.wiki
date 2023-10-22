@@ -5,3 +5,5 @@ Welcome to the NET330 wiki!
 [[ Lab 6-1: NAT Configuration Static ]]
 
 [[ Lab 6-2: NAT Configuration PAT ]]
+
+[[ Lab 8-1B: OSPF PT Configuration ]]
