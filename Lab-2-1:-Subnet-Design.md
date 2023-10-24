@@ -8,3 +8,13 @@ If terminal reads Router# type config to enter Router(config)#
 
 If terminal reads Router(config)# view the Official Guide because config branches into 3 different sections.
 - Under Router(config)# you're allowed to do hostname, enable secret, ip route, interface (ethernet, serial, bri, etc...), router (rip, ospf, igrp, etc...), line (vty, console, etc...)
+
+### Commands to create VLANS on switch
+- Switch(config)# vlan 100 
+- Switch(config-vlan)# name student
+
+### Setting access and trunk ports on switch
+- For this to work you must select an interface using Switch(config)# interface range FastEthernet 0/{port}
+- For an individual port type Switch(config-if)# switchport 'access or trunk' vlan {port}
+- Configure interfaces in "ranges"
+       - in 'Config' mode type Switch(config)# interface range FastEthernet 0/{start port}-{stop port}
