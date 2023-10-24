@@ -18,3 +18,8 @@ If terminal reads Router(config)# view the Official Guide because config branche
 - For an individual port type Switch(config-if)# switchport 'access or trunk' vlan {port}
 - Configure interfaces in "ranges"
        - in 'Config' mode type Switch(config)# interface range FastEthernet 0/{start port}-{stop port}
+
+### IP Routing
+- To turn on routing on multilayer switch type Router(config)ip routing
+- To enter vlan mode Router(config) interface vlan 100
+- To set the ip address and subnet for vlan 100 Router(config-if) ip address {ip} {subnet}
