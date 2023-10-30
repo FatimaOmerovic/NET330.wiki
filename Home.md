@@ -10,4 +10,6 @@ Welcome to the NET330 wiki!
 
 [[ Lab 8-1B: OSPF PT Configuration ]]
 
+[[ Lab 9-2: Build a Network Challenge 2 ]]
+
 [[ OSPF Authentication PT ]]
